@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página de ejemplo">
+    <title>Mi Página Web</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            max-width: 800px;
+            padding: 40px;
+            animation: fadeIn 0.6s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+        }
+
+        .content {
+            margin: 30px 0;
+        }
+
+        .feature {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.3s ease;
+        }
+
+        .feature:hover {
+            transform: translateX(5px);
+        }
+
+        .feature h3 {
+            color: #764ba2;
+            margin-bottom: 10px;
+        }
+
+        button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: block;
+            margin: 20px auto;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #eee;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>¡Bienvenido!</h1>
+            <p class="subtitle">Tu nueva página web está lista</p>
+        </header>
+
+        <main class="content">
+            <div class="feature">
+                <h3>🎨 Diseño Moderno</h3>
+                <p>Esta página cuenta con un diseño atractivo y responsivo que se adapta a cualquier dispositivo.</p>
+            </div>
+
+            <div class="feature">
+                <h3>⚡ Rápida y Ligera</h3>
+                <p>HTML puro y CSS sin dependencias externas para una carga ultrarrápida.</p>
+            </div>
+
+            <div class="feature">
+                <h3>🚀 Lista para Personalizar</h3>
+                <p>Puedes modificar fácilmente los colores, textos y estructura según tus necesidades.</p>
+            </div>
+
+            <button onclick="mostrarMensaje()">Haz clic aquí</button>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 - Creado con HTML, CSS y JavaScript</p>
+        </footer>
+    </div>
+
+    <script>
+        function mostrarMensaje() {
+            alert('¡Hola! 👋 Esta es tu página HTML funcionando correctamente.');
+        }
+
+        // Animación adicional al cargar
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Página cargada correctamente ✅');
+        });
+    </script>
+</body>
+</html>
